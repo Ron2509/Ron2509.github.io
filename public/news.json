@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:26:56.292Z",
+  "updated": "2026-11-29T07:49:32.559Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,13 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "time": "2026-11-28T20:45:00.000Z",
+      "kind": "press"
+    },
     {
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
@@ -93,13 +100,6 @@
       "kind": "press"
     },
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch",
-      "time": "2026-11-26T20:03:54.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "source": "Hugging Face",
@@ -119,20 +119,6 @@
       "source": "The Verge",
       "time": "2026-11-26T09:54:40.000Z",
       "kind": "press"
-    },
-    {
-      "title": "Accenture’s Harpreet Sidhu says hackers have the AI edge, but…",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-gives-hackers-a-slight-edge-says-accentures-harpreet-sidhu/videoshow/136159267.cms",
-      "source": "The Economic Times",
-      "time": "2026-11-26T05:31:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face",
-      "time": "2026-11-26T05:05:36.000Z",
-      "kind": "lab"
     }
   ]
 }
