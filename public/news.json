@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:50:44.717Z",
+  "updated": "2026-12-01T02:53:39.903Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,11 +16,165 @@
   ],
   "items": [
     {
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-01T00:04:39.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge",
+      "time": "2026-11-30T23:06:28.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "source": "Ars Technica",
+      "time": "2026-11-30T22:19:21.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "time": "2026-11-30T22:15:02.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "source": "Ars Technica",
+      "time": "2026-11-30T22:07:30.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch",
+      "time": "2026-11-30T21:17:40.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "source": "The Verge",
+      "time": "2026-11-30T20:32:52.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "source": "Ars Technica",
+      "time": "2026-11-30T20:13:36.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "time": "2026-11-30T20:09:28.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge",
+      "time": "2026-11-30T19:14:07.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-11-30T18:23:03.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review",
+      "time": "2026-11-30T18:19:07.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "source": "Wired",
+      "time": "2026-11-30T18:02:03.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch",
+      "time": "2026-11-30T17:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
+      "time": "2026-11-30T17:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Technology Review",
+      "time": "2026-11-30T16:40:30.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "time": "2026-11-30T16:17:39.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "time": "2026-11-30T15:10:01.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "time": "2026-11-30T15:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Technology Review",
+      "time": "2026-11-30T13:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-11-30T10:17:10.000Z",
+      "kind": "press"
+    },
+    {
       "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
       "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
       "source": "Wired",
       "time": "2026-11-30T08:00:00.000Z",
       "kind": "press"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "time": "2026-11-30T08:00:00.000Z",
+      "kind": "lab"
     },
     {
       "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
@@ -44,74 +198,18 @@
       "kind": "press"
     },
     {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-11-30T06:02:15.000Z",
-      "kind": "press"
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "time": "2026-11-30T00:00:00.000Z",
+      "kind": "lab"
     },
     {
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "source": "TechCrunch",
-      "time": "2026-11-29T21:54:57.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source": "The Verge",
-      "time": "2026-11-29T21:43:48.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "source": "TechCrunch",
-      "time": "2026-11-29T21:29:31.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "source": "TechCrunch",
-      "time": "2026-11-29T15:36:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge",
-      "time": "2026-11-28T18:54:58.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-11-28T11:35:34.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "A data centre cyberattack could disrupt an economy, warns Accenture’s Harpreet Sidhu",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/a-data-centre-cyberattack-could-disrupt-an-economy-warns-accentures-harpreet-sidhu/articleshow/136240942.cms",
-      "source": "The Economic Times",
-      "time": "2026-11-28T07:24:59.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-11-28T01:30:50.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge",
-      "time": "2026-11-27T14:00:00.000Z",
-      "kind": "press"
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "time": "2026-11-30T00:00:00.000Z",
+      "kind": "lab"
     }
   ]
 }
