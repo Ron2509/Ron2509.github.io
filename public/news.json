@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:53:39.903Z",
+  "updated": "2026-12-02T11:05:14.351Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,200 +16,193 @@
   ],
   "items": [
     {
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-02T07:15:18.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "source": "NVIDIA",
+      "time": "2026-12-02T01:19:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch",
+      "time": "2026-12-01T23:45:58.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch",
+      "time": "2026-12-01T23:25:16.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "source": "NVIDIA",
+      "time": "2026-12-01T23:13:57.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "source": "NVIDIA",
+      "time": "2026-12-01T22:23:50.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge",
+      "time": "2026-12-01T22:15:33.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch",
+      "time": "2026-12-01T21:31:12.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge",
+      "time": "2026-12-01T21:07:43.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source": "The Verge",
+      "time": "2026-12-01T20:45:10.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "source": "Wired",
+      "time": "2026-12-01T20:42:45.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-01T19:35:47.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica",
+      "time": "2026-12-01T19:17:08.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "source": "Wired",
+      "time": "2026-12-01T17:35:16.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "time": "2026-12-01T17:01:46.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "time": "2026-12-01T16:58:29.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "time": "2026-12-01T16:30:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "source": "Wired",
+      "time": "2026-12-01T16:08:37.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face",
+      "time": "2026-12-01T15:56:55.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face",
+      "time": "2026-12-01T15:50:26.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-01T15:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-01T13:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI security becomes India Inc's biggest cyber blind spot even as 96% of firms plan bigger budgets",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-security-becomes-india-incs-biggest-cyber-blind-spot-even-as-96-of-firms-plan-bigger-budgets/articleshow/136316718.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-01T12:26:34.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-01T12:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "How Nvidia became a money-making machine worth trillions",
       "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "time": "2026-12-01T00:04:39.000Z",
+      "time": "2026-12-01T10:22:28.000Z",
       "kind": "press"
     },
     {
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "source": "The Verge",
-      "time": "2026-11-30T23:06:28.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "source": "Ars Technica",
-      "time": "2026-11-30T22:19:21.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face",
-      "time": "2026-11-30T22:15:02.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "source": "Ars Technica",
-      "time": "2026-11-30T22:07:30.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "source": "TechCrunch",
-      "time": "2026-11-30T21:17:40.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "source": "The Verge",
-      "time": "2026-11-30T20:32:52.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "source": "Ars Technica",
-      "time": "2026-11-30T20:13:36.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch",
-      "time": "2026-11-30T20:09:28.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge",
-      "time": "2026-11-30T19:14:07.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-11-30T18:23:03.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "MIT Technology Review",
-      "time": "2026-11-30T18:19:07.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "source": "Wired",
-      "time": "2026-11-30T18:02:03.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "TechCrunch",
-      "time": "2026-11-30T17:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI",
-      "time": "2026-11-30T17:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "source": "MIT Technology Review",
-      "time": "2026-11-30T16:40:30.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face",
-      "time": "2026-11-30T16:17:39.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "Hugging Face",
-      "time": "2026-11-30T15:10:01.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google AI",
-      "time": "2026-11-30T15:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "source": "MIT Technology Review",
-      "time": "2026-11-30T13:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-11-30T10:17:10.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "source": "Wired",
-      "time": "2026-11-30T08:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "time": "2026-11-30T08:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "source": "Wired",
-      "time": "2026-11-30T07:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Future of Knowledge Work Summit: Rethinking teams and hiring as AI agents transform the work landscape ahead",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/future-of-knowledge-work-summit-rethinking-teams-and-hiring-as-ai-agents-transform-the-work-landscape-ahead/articleshow/136284604.cms",
+      "title": "'AI is both a friend and a threat. Is your organisation ready?'",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-is-both-a-friend-and-a-threat-is-your-organisation-ready/videoshow/136318010.cms",
       "source": "The Economic Times",
-      "time": "2026-11-30T06:46:01.000Z",
+      "time": "2026-12-01T07:12:38.000Z",
       "kind": "press"
     },
     {
-      "title": "From pilots to business results, is your organisation ready for the ET AI Awards 2027?",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/from-pilots-to-business-results-is-your-organisation-ready-for-the-et-ai-awards-2027/articleshow/136282145.cms",
+      "title": "India’s semiconductor future will be written by those who own the IP",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/indias-semiconductor-future-will-be-written-by-those-who-own-the-ip/articleshow/136314380.cms",
       "source": "The Economic Times",
-      "time": "2026-11-30T06:23:52.000Z",
+      "time": "2026-12-01T05:11:04.000Z",
       "kind": "press"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "time": "2026-11-30T00:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
-      "time": "2026-11-30T00:00:00.000Z",
-      "kind": "lab"
     }
   ]
 }
