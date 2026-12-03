@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:05:14.351Z",
+  "updated": "2026-12-03T15:13:16.157Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,192 +16,171 @@
   ],
   "items": [
     {
-      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "time": "2026-12-02T07:15:18.000Z",
+      "time": "2026-12-03T14:55:41.000Z",
       "kind": "press"
     },
     {
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "source": "NVIDIA",
-      "time": "2026-12-02T01:19:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
       "source": "TechCrunch",
-      "time": "2026-12-01T23:45:58.000Z",
+      "time": "2026-12-03T14:20:33.000Z",
       "kind": "press"
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "TechCrunch",
-      "time": "2026-12-01T23:25:16.000Z",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-03T14:00:00.000Z",
       "kind": "press"
     },
     {
-      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-      "source": "NVIDIA",
-      "time": "2026-12-01T23:13:57.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "source": "NVIDIA",
-      "time": "2026-12-01T22:23:50.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "source": "The Verge",
-      "time": "2026-12-01T22:15:33.000Z",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-03T14:00:00.000Z",
       "kind": "press"
     },
     {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source": "TechCrunch",
-      "time": "2026-12-01T21:31:12.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "source": "The Verge",
-      "time": "2026-12-01T21:07:43.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "source": "The Verge",
-      "time": "2026-12-01T20:45:10.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
       "source": "Wired",
-      "time": "2026-12-01T20:42:45.000Z",
+      "time": "2026-12-03T14:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "time": "2026-12-03T14:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "India’s PSA on intellectual decline, the rise of the machines, & who's in charge of science",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/indias-psa-on-intellectual-decline-the-rise-of-the-machines-whos-in-charge-of-science/videoshow/136408431.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-03T10:31:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge",
+      "time": "2026-12-03T10:28:30.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "source": "Wired",
+      "time": "2026-12-03T10:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face",
+      "time": "2026-12-03T05:01:31.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch",
+      "time": "2026-12-03T02:10:36.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-03T00:31:07.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "source": "Wired",
+      "time": "2026-12-03T00:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source": "NVIDIA",
+      "time": "2026-12-02T21:58:18.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch",
+      "time": "2026-12-02T20:46:53.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "time": "2026-12-02T20:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "time": "2026-12-02T20:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "source": "Ars Technica",
+      "time": "2026-12-02T19:21:36.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge",
+      "time": "2026-12-02T19:01:43.000Z",
       "kind": "press"
     },
     {
       "title": "Canada warns some public websites may go offline after AI cyber threats",
       "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "time": "2026-12-01T19:35:47.000Z",
+      "time": "2026-12-02T17:43:28.000Z",
       "kind": "press"
     },
     {
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "source": "Ars Technica",
-      "time": "2026-12-01T19:17:08.000Z",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
+      "time": "2026-12-02T16:00:00.000Z",
       "kind": "press"
     },
     {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "source": "Wired",
-      "time": "2026-12-01T17:35:16.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "time": "2026-12-01T17:01:46.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "time": "2026-12-01T16:58:29.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "time": "2026-12-01T16:30:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-      "source": "Wired",
-      "time": "2026-12-01T16:08:37.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "source": "Hugging Face",
-      "time": "2026-12-01T15:56:55.000Z",
+      "time": "2026-12-02T15:59:23.000Z",
       "kind": "lab"
     },
     {
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "source": "Hugging Face",
-      "time": "2026-12-01T15:50:26.000Z",
+      "time": "2026-12-02T15:06:47.000Z",
       "kind": "lab"
     },
     {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-01T15:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-01T13:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI security becomes India Inc's biggest cyber blind spot even as 96% of firms plan bigger budgets",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-security-becomes-india-incs-biggest-cyber-blind-spot-even-as-96-of-firms-plan-bigger-budgets/articleshow/136316718.cms",
+      "title": "\"Doctors Who Don't Use AI Will Be Replaced\" | Apollo's Dr Sangita Reddy",
+      "url": "https://economictimes.indiatimes.com/explore-all/doctors-who-dont-use-ai-will-be-replaced-apollos-dr-sangita-reddy/videoshow/136371667.cms",
       "source": "The Economic Times",
-      "time": "2026-12-01T12:26:34.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-01T12:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-01T10:22:28.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "'AI is both a friend and a threat. Is your organisation ready?'",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-is-both-a-friend-and-a-threat-is-your-organisation-ready/videoshow/136318010.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-01T07:12:38.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "India’s semiconductor future will be written by those who own the IP",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/indias-semiconductor-future-will-be-written-by-those-who-own-the-ip/articleshow/136314380.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-01T05:11:04.000Z",
+      "time": "2026-12-02T11:19:03.000Z",
       "kind": "press"
     }
   ]
