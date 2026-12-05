@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:13:35.612Z",
+  "updated": "2026-12-05T20:47:19.304Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,45 +16,66 @@
   ],
   "items": [
     {
-      "title": "Meet the face behind a viral AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-05T07:48:33.000Z",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "time": "2026-12-05T20:22:40.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "time": "2026-12-05T18:51:03.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "time": "2026-12-05T16:45:11.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "time": "2026-12-05T15:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "Wired",
+      "time": "2026-12-05T13:00:00.000Z",
       "kind": "press"
     },
     {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "time": "2026-12-05T06:57:02.000Z",
+      "time": "2026-12-05T10:59:40.000Z",
       "kind": "press"
     },
     {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch",
-      "time": "2026-12-05T01:29:08.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "time": "2026-12-05T00:14:47.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "time": "2026-12-04T22:07:35.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "time": "2026-12-04T21:14:42.000Z",
+      "time": "2026-12-05T09:14:54.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "time": "2026-12-05T09:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-05T07:48:33.000Z",
       "kind": "press"
     },
     {
@@ -107,13 +128,6 @@
       "kind": "press"
     },
     {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "time": "2026-12-04T12:00:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
       "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
       "source": "Wired",
@@ -125,41 +139,6 @@
       "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
       "source": "Wired",
       "time": "2026-12-04T10:30:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "time": "2026-12-04T00:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face",
-      "time": "2026-12-04T00:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "source": "NVIDIA",
-      "time": "2026-12-03T23:53:06.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "source": "NVIDIA",
-      "time": "2026-12-03T23:41:53.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "source": "Wired",
-      "time": "2026-12-03T22:13:08.000Z",
       "kind": "press"
     }
   ]
