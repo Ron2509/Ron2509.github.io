@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:28:07.483Z",
+  "updated": "2026-12-05T08:13:35.612Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,10 +16,87 @@
   ],
   "items": [
     {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "time": "2026-12-04T13:17:20.000Z",
+      "time": "2026-12-05T07:48:33.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-05T06:57:02.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "time": "2026-12-05T01:29:08.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "time": "2026-12-05T00:14:47.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "time": "2026-12-04T22:07:35.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-04T21:14:42.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica",
+      "time": "2026-12-04T20:37:49.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "time": "2026-12-04T19:48:39.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "time": "2026-12-04T18:45:03.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "time": "2026-12-04T16:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "time": "2026-12-04T15:30:06.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "time": "2026-12-04T13:57:34.000Z",
       "kind": "press"
     },
     {
@@ -27,13 +104,6 @@
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/doctors-who-dont-use-ai-will-be-replaced-apollos-dr-sangita-reddy/videoshow/136455172.cms",
       "source": "The Economic Times",
       "time": "2026-12-04T13:08:02.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-04T12:41:08.000Z",
       "kind": "press"
     },
     {
@@ -58,25 +128,11 @@
       "kind": "press"
     },
     {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-04T10:09:32.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "time": "2026-12-04T00:35:52.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "source": "TechCrunch",
-      "time": "2026-12-04T00:14:12.000Z",
-      "kind": "press"
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "time": "2026-12-04T00:00:00.000Z",
+      "kind": "lab"
     },
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -100,116 +156,11 @@
       "kind": "lab"
     },
     {
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "The Verge",
-      "time": "2026-12-03T23:15:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "The Verge",
-      "time": "2026-12-03T22:59:14.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "TechCrunch",
-      "time": "2026-12-03T22:22:38.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Jensen Huang’s Story Keeps Changing",
       "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
       "source": "Wired",
       "time": "2026-12-03T22:13:08.000Z",
       "kind": "press"
-    },
-    {
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "source": "Ars Technica",
-      "time": "2026-12-03T18:39:06.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "time": "2026-12-03T18:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "source": "NVIDIA",
-      "time": "2026-12-03T17:43:50.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI",
-      "time": "2026-12-03T17:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face",
-      "time": "2026-12-03T15:55:32.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-03T14:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-03T14:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
-      "time": "2026-12-03T14:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI",
-      "time": "2026-12-03T14:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "time": "2026-12-03T12:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "India’s PSA on intellectual decline, the rise of the machines, & who's in charge of science",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/indias-psa-on-intellectual-decline-the-rise-of-the-machines-whos-in-charge-of-science/videoshow/136408431.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-03T10:31:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI",
-      "time": "2026-12-03T08:00:00.000Z",
-      "kind": "lab"
     }
   ]
 }
