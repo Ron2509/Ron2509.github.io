@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:47:19.304Z",
+  "updated": "2026-12-06T07:58:26.267Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,10 +16,38 @@
   ],
   "items": [
     {
+      "title": "ET AI Explainer: What OpenAI and Anthropic found and why it matters for internet security",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/et-ai-explainer-what-openai-and-anthropic-found-and-why-it-matters-for-internet-security/articleshow/136492719.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-06T03:45:39.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "time": "2026-12-05T22:46:47.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-05T20:56:26.000Z",
+      "kind": "press"
+    },
+    {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "source": "TechCrunch",
       "time": "2026-12-05T20:22:40.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "time": "2026-12-05T19:49:32.000Z",
       "kind": "press"
     },
     {
@@ -72,73 +100,10 @@
       "kind": "lab"
     },
     {
-      "title": "Meet the face behind a viral AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-05T07:48:33.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
       "source": "Ars Technica",
       "time": "2026-12-04T20:37:49.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "time": "2026-12-04T19:48:39.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "source": "The Verge",
-      "time": "2026-12-04T18:45:03.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "time": "2026-12-04T16:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face",
-      "time": "2026-12-04T15:30:06.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "The Verge",
-      "time": "2026-12-04T13:57:34.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "\"Doctors Who Don't Use AI Will Be Replaced\" | Apollo's Dr Sangita Reddy",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/doctors-who-dont-use-ai-will-be-replaced-apollos-dr-sangita-reddy/videoshow/136455172.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-04T13:08:02.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "source": "Wired",
-      "time": "2026-12-04T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "source": "Wired",
-      "time": "2026-12-04T10:30:00.000Z",
       "kind": "press"
     }
   ]
