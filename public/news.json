@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:58:26.267Z",
+  "updated": "2026-12-06T20:48:35.378Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,48 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "time": "2026-12-06T20:29:22.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "time": "2026-12-06T19:11:59.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "time": "2026-12-06T16:32:36.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "time": "2026-12-06T16:21:15.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "From building sites to air taxis, Indian startups take their pitch to GITEX Dubai",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/from-building-sites-to-air-taxis-indian-startups-take-their-pitch-to-dubai/articleshow/136500373.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-06T13:29:28.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired",
+      "time": "2026-12-06T12:00:00.000Z",
+      "kind": "press"
+    },
     {
       "title": "ET AI Explainer: What OpenAI and Anthropic found and why it matters for internet security",
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/et-ai-explainer-what-openai-and-anthropic-found-and-why-it-matters-for-internet-security/articleshow/136492719.cms",
@@ -44,34 +86,6 @@
       "kind": "press"
     },
     {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
-      "time": "2026-12-05T19:49:32.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch",
-      "time": "2026-12-05T18:51:03.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch",
-      "time": "2026-12-05T16:45:11.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge",
-      "time": "2026-12-05T15:00:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
       "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
       "source": "Wired",
@@ -98,13 +112,6 @@
       "source": "OpenAI",
       "time": "2026-12-05T09:00:00.000Z",
       "kind": "lab"
-    },
-    {
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "source": "Ars Technica",
-      "time": "2026-12-04T20:37:49.000Z",
-      "kind": "press"
     }
   ]
 }
