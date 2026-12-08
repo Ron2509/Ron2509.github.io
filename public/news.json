@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:45:24.035Z",
+  "updated": "2026-12-08T02:26:43.512Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,6 +16,132 @@
   ],
   "items": [
     {
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-08T01:09:29.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "time": "2026-12-07T23:21:34.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "source": "NVIDIA",
+      "time": "2026-12-07T23:05:46.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA",
+      "time": "2026-12-07T22:09:17.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "time": "2026-12-07T21:23:35.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-07T21:16:30.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "time": "2026-12-07T20:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "source": "Ars Technica",
+      "time": "2026-12-07T19:02:43.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-07T18:28:21.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge",
+      "time": "2026-12-07T18:26:12.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "time": "2026-12-07T18:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica",
+      "time": "2026-12-07T17:52:54.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "time": "2026-12-07T16:00:39.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Only China could rescue the US if its AI bubble bursts, says Victor Gao",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/only-china-could-rescue-the-us-if-its-ai-bubble-bursts-says-victor-gao/articleshow/136534845.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-07T15:41:48.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge",
+      "time": "2026-12-07T12:30:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "From copilots to employees, Cars24’s Vikram Chopra sees a bigger role for AI agents",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/from-copilots-to-employees-cars24s-vikram-chopra-sees-a-bigger-role-for-ai-agents/articleshow/136528020.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-07T12:03:36.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-07T11:21:08.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-07T10:47:52.000Z",
+      "kind": "press"
+    },
+    {
       "title": "GITEX 2026: Speed, not data, will decide the AI race, says UAE minister Omar Al Olama",
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/gitex-2026-speed-not-data-will-decide-the-ai-race-says-uae-ai-minister-omar-al-olama/articleshow/136517777.cms",
       "source": "The Economic Times",
@@ -23,80 +149,17 @@
       "kind": "press"
     },
     {
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-07T00:28:13.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
-      "time": "2026-12-06T21:42:49.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch",
-      "time": "2026-12-06T21:03:40.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch",
-      "time": "2026-12-06T20:29:22.000Z",
-      "kind": "press"
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "time": "2026-12-07T00:00:00.000Z",
+      "kind": "lab"
     },
     {
       "title": "Apple could build an App Store for AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "source": "The Verge",
       "time": "2026-12-06T19:11:59.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge",
-      "time": "2026-12-06T16:21:15.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "From building sites to air taxis, Indian startups take their pitch to GITEX Dubai",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/from-building-sites-to-air-taxis-indian-startups-take-their-pitch-to-dubai/articleshow/136500373.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-06T13:29:28.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "source": "Wired",
-      "time": "2026-12-06T12:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "ET AI Explainer: What OpenAI and Anthropic found and why it matters for internet security",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/et-ai-explainer-what-openai-and-anthropic-found-and-why-it-matters-for-internet-security/articleshow/136492719.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-06T03:45:39.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "source": "The Verge",
-      "time": "2026-12-05T22:46:47.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-05T20:56:26.000Z",
       "kind": "press"
     }
   ]
