@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:41:29.951Z",
+  "updated": "2026-12-09T11:50:22.949Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,14 +16,49 @@
   ],
   "items": [
     {
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-08T23:21:10.000Z",
+      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "source": "Wired",
+      "time": "2026-12-09T11:45:00.000Z",
       "kind": "press"
     },
     {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "GITEX 2026: NYU’s Gary Marcus warns AI may have pushed cybersecurity into its most dangerous moment",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/gitex-2026-nyus-gary-marcus-warns-ai-may-have-pushed-cybersecurity-into-its-most-dangerous-moment/articleshow/136591118.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-09T11:35:11.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Knowledge work can get automated, the advisory part will remain: Axis Bank’s AI chief",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/knowledge-work-can-get-automated-the-advisory-part-will-remain-axis-banks-ai-chief/articleshow/136587955.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-09T09:51:01.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-09T09:49:37.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-09T06:45:37.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch",
+      "time": "2026-12-08T23:54:44.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch",
       "time": "2026-12-08T23:06:51.000Z",
@@ -41,13 +76,6 @@
       "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "source": "TechCrunch",
       "time": "2026-12-08T20:32:13.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "source": "TechCrunch",
-      "time": "2026-12-08T20:08:46.000Z",
       "kind": "press"
     },
     {
@@ -149,13 +177,6 @@
       "kind": "lab"
     },
     {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-08T10:17:17.000Z",
-      "kind": "press"
-    },
-    {
       "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
       "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
       "source": "Wired",
@@ -181,34 +202,6 @@
       "url": "https://huggingface.co/blog/ssh-post-quantum",
       "source": "Hugging Face",
       "time": "2026-12-08T00:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "source": "NVIDIA",
-      "time": "2026-12-07T23:05:46.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "source": "NVIDIA",
-      "time": "2026-12-07T22:09:17.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-07T18:28:21.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "time": "2026-12-07T18:00:00.000Z",
       "kind": "lab"
     }
   ]
