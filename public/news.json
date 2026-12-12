@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:02:17.346Z",
+  "updated": "2026-12-12T06:00:25.541Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,10 +16,87 @@
   ],
   "items": [
     {
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "title": "Where would Tamil Nadu’s AI minister put his next rupee?",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/where-would-tamil-nadus-ai-minister-put-his-next-rupee/videoshow/136673598.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-12T05:51:01.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "source": "TechCrunch",
-      "time": "2026-12-11T00:55:42.000Z",
+      "time": "2026-12-12T00:11:21.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge",
+      "time": "2026-12-11T23:13:05.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "time": "2026-12-11T20:57:05.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "time": "2026-12-11T19:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "time": "2026-12-11T19:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-11T18:23:07.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch",
+      "time": "2026-12-11T16:10:27.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "source": "The Verge",
+      "time": "2026-12-11T15:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "time": "2026-12-11T14:59:34.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-11T11:15:53.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "If you’re not automating routine work, you’re not a very good businessman: Sorin's Subeer Monga",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/if-youre-not-automating-routine-work-youre-not-a-very-good-businessman-sorins-subeer-monga/articleshow/136650779.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-11T10:04:18.000Z",
       "kind": "press"
     },
     {
@@ -30,38 +107,31 @@
       "kind": "press"
     },
     {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "time": "2026-12-11T00:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "time": "2026-12-11T00:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "time": "2026-12-11T00:00:00.000Z",
+      "kind": "lab"
+    },
+    {
       "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
       "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
       "source": "Wired",
       "time": "2026-12-10T23:21:20.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "time": "2026-12-10T21:59:56.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "time": "2026-12-10T21:28:16.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch",
-      "time": "2026-12-10T21:20:03.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch",
-      "time": "2026-12-10T21:14:59.000Z",
       "kind": "press"
     },
     {
@@ -79,13 +149,6 @@
       "kind": "press"
     },
     {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge",
-      "time": "2026-12-10T19:29:32.000Z",
-      "kind": "press"
-    },
-    {
       "title": "AI firms want Australia to change copyright laws - artists are crying foul",
       "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -98,118 +161,6 @@
       "source": "Hugging Face",
       "time": "2026-12-10T19:15:09.000Z",
       "kind": "lab"
-    },
-    {
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "Ars Technica",
-      "time": "2026-12-10T17:25:57.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "time": "2026-12-10T17:06:40.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "source": "NVIDIA",
-      "time": "2026-12-10T17:00:35.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "time": "2026-12-10T17:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI",
-      "time": "2026-12-10T17:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI",
-      "time": "2026-12-10T17:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "time": "2026-12-10T15:05:52.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "time": "2026-12-10T15:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI",
-      "time": "2026-12-10T14:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "Google DeepMind",
-      "time": "2026-12-10T13:59:25.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI",
-      "time": "2026-12-10T12:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "AI-native freshers will beat those who only manage tools: DSCI's Vinayak Godse",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-native-freshers-will-beat-those-who-only-manage-tools-dscis-vinayak-godse/articleshow/136617718.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-10T10:44:52.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-10T10:10:25.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face",
-      "time": "2026-12-10T09:18:08.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Why Abu Dhabi’s AI Factory gives every AI agent an ID",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/why-abu-dhabis-ai-factory-gives-every-ai-agent-an-id/videoshow/136616815.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-10T08:59:01.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Who answers when an AI public servant gets it wrong?",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/who-answers-when-an-ai-public-servant-gets-it-wrong/videoshow/136616766.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-10T08:57:01.000Z",
-      "kind": "press"
     }
   ]
 }
