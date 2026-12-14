@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:47:02.152Z",
+  "updated": "2026-12-14T03:55:45.468Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,10 +16,31 @@
   ],
   "items": [
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "source": "TechCrunch",
-      "time": "2026-12-12T20:50:56.000Z",
+      "time": "2026-12-13T21:51:05.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "time": "2026-12-13T19:33:17.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "time": "2026-12-13T16:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "Wired",
+      "time": "2026-12-13T11:30:00.000Z",
       "kind": "press"
     },
     {
@@ -27,20 +48,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "source": "The Verge",
       "time": "2026-12-12T19:13:02.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "time": "2026-12-12T18:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "time": "2026-12-12T17:27:55.000Z",
       "kind": "press"
     },
     {
@@ -97,6 +104,27 @@
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "source": "MIT Technology Review",
       "time": "2026-12-11T18:23:07.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "time": "2026-12-11T14:59:34.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-11T11:15:53.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "If you’re not automating routine work, you’re not a very good businessman: Sorin's Subeer Monga",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/if-youre-not-automating-routine-work-youre-not-a-very-good-businessman-sorins-subeer-monga/articleshow/136650779.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-11T10:04:18.000Z",
       "kind": "press"
     }
   ]
