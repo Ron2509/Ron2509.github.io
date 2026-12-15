@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:55:45.468Z",
+  "updated": "2026-12-15T10:14:22.365Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,115 +16,171 @@
   ],
   "items": [
     {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "TechCrunch",
-      "time": "2026-12-13T21:51:05.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch",
-      "time": "2026-12-13T19:33:17.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "source": "TechCrunch",
-      "time": "2026-12-13T16:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "source": "Wired",
-      "time": "2026-12-13T11:30:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge",
-      "time": "2026-12-12T19:13:02.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge",
-      "time": "2026-12-12T17:24:57.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "source": "Wired",
-      "time": "2026-12-12T13:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge",
-      "time": "2026-12-12T12:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI solves century-old math problems, tranforming research and unsettling young mathematicians",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-solves-century-old-math-problems-tranforming-research-and-unsettling-young-mathematicians/articleshow/136679012.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-12T11:23:07.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "source": "Wired",
-      "time": "2026-12-12T10:30:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Where would Tamil Nadu’s AI minister put his next rupee?",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/where-would-tamil-nadus-ai-minister-put-his-next-rupee/videoshow/136673598.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-12T05:51:01.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "time": "2026-12-11T19:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-11T18:23:07.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "time": "2026-12-11T14:59:34.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "time": "2026-12-11T11:15:53.000Z",
+      "time": "2026-12-15T10:02:26.000Z",
       "kind": "press"
     },
     {
-      "title": "If you’re not automating routine work, you’re not a very good businessman: Sorin's Subeer Monga",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/if-youre-not-automating-routine-work-youre-not-a-very-good-businessman-sorins-subeer-monga/articleshow/136650779.cms",
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-15T10:00:20.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "source": "Wired",
+      "time": "2026-12-15T10:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-15T08:24:23.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch",
+      "time": "2026-12-15T00:46:47.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-15T00:03:13.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "time": "2026-12-14T21:49:44.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "time": "2026-12-14T20:41:52.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "time": "2026-12-14T20:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "time": "2026-12-14T19:38:11.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
+      "time": "2026-12-14T19:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge",
+      "time": "2026-12-14T18:32:19.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge",
+      "time": "2026-12-14T18:16:12.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-14T18:07:49.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "time": "2026-12-14T18:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "time": "2026-12-14T18:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "source": "Wired",
+      "time": "2026-12-14T17:01:57.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "NVIDIA",
+      "time": "2026-12-14T17:00:57.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica",
+      "time": "2026-12-14T17:00:04.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica",
+      "time": "2026-12-14T12:00:59.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "source": "Wired",
+      "time": "2026-12-14T12:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI engineers in India earn twice as much as software engineers, but most pay hikes lag inflation: Report",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-engineers-in-india-earn-twice-as-much-as-software-engineers-but-most-pay-hikes-lag-inflation-report/articleshow/136723955.cms",
       "source": "The Economic Times",
-      "time": "2026-12-11T10:04:18.000Z",
+      "time": "2026-12-14T10:16:13.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-14T10:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI made engineers more productive, so we hired more: Cult.fit CTO Santhosh Kumar",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-made-engineers-more-productive-so-we-hired-more-cult-fit-cto-santhosh-kumar/articleshow/136715973.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-14T05:36:26.000Z",
       "kind": "press"
     }
   ]
