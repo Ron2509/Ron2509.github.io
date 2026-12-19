@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:35:20.666Z",
+  "updated": "2026-12-19T17:13:56.998Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,24 +16,59 @@
   ],
   "items": [
     {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "time": "2026-12-19T15:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "time": "2026-12-19T14:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "source": "Wired",
+      "time": "2026-12-19T13:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "time": "2026-12-19T13:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "source": "Wired",
+      "time": "2026-12-19T11:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/deloitte-india-launches-nvidia-powered-digital-twin-for-ai-data-centre-planning-and-operations/articleshow/136872489.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-19T08:53:42.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI threatens the entry-level jobs that built India's IT middle class",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871510.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-19T07:27:41.000Z",
+      "kind": "press"
+    },
+    {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "source": "TechCrunch",
       "time": "2026-12-18T23:43:27.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source": "The Verge",
-      "time": "2026-12-18T23:04:08.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "source": "The Verge",
-      "time": "2026-12-18T22:37:33.000Z",
       "kind": "press"
     },
     {
@@ -79,13 +114,6 @@
       "kind": "lab"
     },
     {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge",
-      "time": "2026-12-18T13:00:03.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
       "source": "Wired",
@@ -100,31 +128,10 @@
       "kind": "lab"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "source": "Wired",
-      "time": "2026-12-18T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "AI actress Tilly Norwood wants to work with Shah Rukh Khan, but on one condition",
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-actress-tilly-norwood-wants-to-work-with-shah-rukh-khan-but-on-one-condition/videoshow/136848889.cms",
       "source": "The Economic Times",
       "time": "2026-12-18T10:34:02.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-      "source": "Wired",
-      "time": "2026-12-18T10:30:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "‘No organisation is making money out of AI,’ says Great Place To Work India CEO",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/no-organisation-is-making-money-out-of-ai-says-great-place-to-work-india-ceo/articleshow/136844084.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-18T08:47:56.000Z",
       "kind": "press"
     },
     {
@@ -147,41 +154,6 @@
       "source": "BBC News",
       "time": "2026-12-18T07:06:04.000Z",
       "kind": "press"
-    },
-    {
-      "title": "Anthropic makes a bigger bet on Indian languages with Claude",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/anthropic-makes-a-bigger-bet-on-indian-languages-with-claude/articleshow/136841802.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-18T06:49:05.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "time": "2026-12-18T05:00:13.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face",
-      "time": "2026-12-18T00:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-17T23:22:33.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face",
-      "time": "2026-12-17T19:24:18.000Z",
-      "kind": "lab"
     }
   ]
 }
