@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:29:00.291Z",
+  "updated": "2026-12-20T17:27:22.278Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,34 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "time": "2026-12-20T17:26:34.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "time": "2026-12-20T16:10:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "time": "2026-12-20T11:59:15.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "Wired",
+      "time": "2026-12-20T10:30:00.000Z",
+      "kind": "press"
+    },
     {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
@@ -34,13 +62,6 @@
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "source": "TechCrunch",
       "time": "2026-12-19T20:43:28.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch",
-      "time": "2026-12-19T20:05:57.000Z",
       "kind": "press"
     },
     {
@@ -65,13 +86,6 @@
       "kind": "press"
     },
     {
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge",
-      "time": "2026-12-19T13:00:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
       "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
       "source": "Wired",
@@ -90,27 +104,6 @@
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871510.cms",
       "source": "The Economic Times",
       "time": "2026-12-19T07:27:41.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch",
-      "time": "2026-12-18T23:43:27.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source": "Ars Technica",
-      "time": "2026-12-18T21:59:31.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "source": "Ars Technica",
-      "time": "2026-12-18T17:59:32.000Z",
       "kind": "press"
     }
   ]
