@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:01:31.539Z",
+  "updated": "2026-12-21T21:13:25.370Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,6 +16,153 @@
   ],
   "items": [
     {
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica",
+      "time": "2026-12-21T21:08:03.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-21T20:46:23.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica",
+      "time": "2026-12-21T20:29:59.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch",
+      "time": "2026-12-21T20:14:47.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch",
+      "time": "2026-12-21T19:30:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-21T19:26:41.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge",
+      "time": "2026-12-21T19:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "time": "2026-12-21T18:13:37.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "time": "2026-12-21T18:12:39.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "time": "2026-12-21T17:08:49.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "time": "2026-12-21T16:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-21T15:54:41.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "The Verge",
+      "time": "2026-12-21T15:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-21T14:53:39.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "source": "The Verge",
+      "time": "2026-12-21T14:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "time": "2026-12-21T14:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica",
+      "time": "2026-12-21T12:00:51.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "source": "Wired",
+      "time": "2026-12-21T12:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "source": "Wired",
+      "time": "2026-12-21T11:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "source": "Wired",
+      "time": "2026-12-21T11:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "time": "2026-12-21T06:00:00.000Z",
+      "kind": "lab"
+    },
+    {
       "title": "The man who hunts hackers wants the laws of science fiction to govern AI",
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/eugene-kaspersky-ai-regulation-isaac-asimov-three-laws-of-robotics-cybersecurity/articleshow/136911352.cms",
       "source": "The Economic Times",
@@ -23,151 +170,11 @@
       "kind": "press"
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "source": "The Verge",
-      "time": "2026-12-21T02:03:04.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "source": "TechCrunch",
-      "time": "2026-12-21T01:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch",
-      "time": "2026-12-20T21:48:42.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch",
-      "time": "2026-12-20T21:05:06.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge",
-      "time": "2026-12-20T11:59:15.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "source": "Wired",
-      "time": "2026-12-20T10:30:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-20T00:40:33.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-19T23:05:29.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge",
-      "time": "2026-12-19T15:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "source": "Wired",
-      "time": "2026-12-19T13:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "source": "Wired",
-      "time": "2026-12-19T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/deloitte-india-launches-nvidia-powered-digital-twin-for-ai-data-centre-planning-and-operations/articleshow/136872489.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-19T08:53:42.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI threatens the entry-level jobs that built India's IT middle class",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871510.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-19T07:27:41.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source": "Ars Technica",
-      "time": "2026-12-18T21:59:31.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "source": "Ars Technica",
-      "time": "2026-12-18T17:59:32.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Ars Technica",
-      "time": "2026-12-18T17:00:22.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "time": "2026-12-18T16:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
       "source": "OpenAI",
-      "time": "2026-12-18T11:30:00.000Z",
+      "time": "2026-12-21T05:44:00.000Z",
       "kind": "lab"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI",
-      "time": "2026-12-18T08:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "time": "2026-12-18T08:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-18T07:06:04.000Z",
-      "kind": "press"
     }
   ]
 }
