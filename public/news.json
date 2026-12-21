@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:27:22.278Z",
+  "updated": "2026-12-21T06:01:31.539Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,17 +16,38 @@
   ],
   "items": [
     {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch",
-      "time": "2026-12-20T17:26:34.000Z",
+      "title": "The man who hunts hackers wants the laws of science fiction to govern AI",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/eugene-kaspersky-ai-regulation-isaac-asimov-three-laws-of-robotics-cybersecurity/articleshow/136911352.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-21T05:47:18.000Z",
       "kind": "press"
     },
     {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "time": "2026-12-21T02:03:04.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "source": "TechCrunch",
-      "time": "2026-12-20T16:10:00.000Z",
+      "time": "2026-12-21T01:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "time": "2026-12-20T21:48:42.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "time": "2026-12-20T21:05:06.000Z",
       "kind": "press"
     },
     {
@@ -58,24 +79,10 @@
       "kind": "press"
     },
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch",
-      "time": "2026-12-19T20:43:28.000Z",
-      "kind": "press"
-    },
-    {
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "The Verge",
       "time": "2026-12-19T15:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge",
-      "time": "2026-12-19T14:00:00.000Z",
       "kind": "press"
     },
     {
@@ -104,6 +111,62 @@
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871510.cms",
       "source": "The Economic Times",
       "time": "2026-12-19T07:27:41.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica",
+      "time": "2026-12-18T21:59:31.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source": "Ars Technica",
+      "time": "2026-12-18T17:59:32.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
+      "time": "2026-12-18T17:00:22.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "time": "2026-12-18T16:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "time": "2026-12-18T11:30:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "time": "2026-12-18T08:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "time": "2026-12-18T08:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-18T07:06:04.000Z",
       "kind": "press"
     }
   ]
