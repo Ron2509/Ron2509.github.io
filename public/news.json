@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:13:25.370Z",
+  "updated": "2026-12-22T06:55:36.020Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,55 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/hiring-is-no-longer-a-proxy-for-growth-says-gaja-capitals-gopal-jain/articleshow/136941396.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-22T06:28:29.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge",
+      "time": "2026-12-21T23:05:26.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-21T22:46:57.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "time": "2026-12-21T21:55:48.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "source": "Wired",
+      "time": "2026-12-21T21:52:38.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica",
+      "time": "2026-12-21T21:44:38.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "time": "2026-12-21T21:35:40.000Z",
+      "kind": "press"
+    },
     {
       "title": "When AI can outthink us, what still makes humans special?",
       "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
@@ -44,13 +93,6 @@
       "kind": "press"
     },
     {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch",
-      "time": "2026-12-21T19:30:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "source": "MIT Technology Review",
@@ -62,13 +104,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "source": "The Verge",
       "time": "2026-12-21T19:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch",
-      "time": "2026-12-21T18:13:37.000Z",
       "kind": "press"
     },
     {
@@ -107,20 +142,6 @@
       "kind": "press"
     },
     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-21T14:53:39.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source": "The Verge",
-      "time": "2026-12-21T14:00:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
       "source": "OpenAI",
@@ -128,24 +149,10 @@
       "kind": "lab"
     },
     {
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "source": "Ars Technica",
-      "time": "2026-12-21T12:00:51.000Z",
-      "kind": "press"
-    },
-    {
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
       "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
       "source": "Wired",
       "time": "2026-12-21T12:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "source": "Wired",
-      "time": "2026-12-21T11:00:00.000Z",
       "kind": "press"
     },
     {
