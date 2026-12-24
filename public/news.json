@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:32:58.587Z",
+  "updated": "2026-12-24T19:05:05.011Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,6 +16,69 @@
   ],
   "items": [
     {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "time": "2026-12-24T18:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "time": "2026-12-24T16:01:28.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "time": "2026-12-24T15:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "time": "2026-12-24T13:08:03.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "time": "2026-12-24T12:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Top bosses are taking charge of AI as companies push for returns: HCLTech’s Alan Flower",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/top-bosses-are-taking-charge-of-ai-as-companies-push-for-returns-hcltechs-alan-flower/articleshow/137013131.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-24T11:37:51.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "source": "Wired",
+      "time": "2026-12-24T11:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "source": "Wired",
+      "time": "2026-12-24T11:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "time": "2026-12-24T10:00:00.000Z",
+      "kind": "press"
+    },
+    {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "source": "TechCrunch",
@@ -23,24 +86,10 @@
       "kind": "press"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "time": "2026-12-23T18:51:10.000Z",
-      "kind": "press"
-    },
-    {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "source": "Ars Technica",
       "time": "2026-12-23T18:30:32.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "time": "2026-12-23T18:12:10.000Z",
       "kind": "press"
     },
     {
@@ -65,31 +114,10 @@
       "kind": "press"
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge",
-      "time": "2026-12-23T16:07:21.000Z",
-      "kind": "press"
-    },
-    {
       "title": "US AI regulations, from principles to (a lack of) actions",
       "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "source": "Ars Technica",
       "time": "2026-12-23T16:01:07.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source": "The Verge",
-      "time": "2026-12-23T15:13:22.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Friend’s AI pendant is now $999 per month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "source": "The Verge",
-      "time": "2026-12-23T14:03:21.000Z",
       "kind": "press"
     },
     {
@@ -112,34 +140,6 @@
       "source": "BBC News",
       "time": "2026-12-23T09:57:01.000Z",
       "kind": "press"
-    },
-    {
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "source": "Wired",
-      "time": "2026-12-23T07:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI",
-      "time": "2026-12-23T00:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI",
-      "time": "2026-12-23T00:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
-      "time": "2026-12-22T19:00:00.000Z",
-      "kind": "lab"
     }
   ]
 }
