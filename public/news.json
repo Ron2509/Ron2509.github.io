@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:05:05.011Z",
+  "updated": "2026-12-25T06:43:35.345Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,13 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "time": "2026-12-24T22:32:42.000Z",
+      "kind": "press"
+    },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -76,69 +83,6 @@
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review",
       "time": "2026-12-24T10:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
-      "time": "2026-12-23T22:19:38.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "source": "Ars Technica",
-      "time": "2026-12-23T18:30:32.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source": "Ars Technica",
-      "time": "2026-12-23T17:22:03.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-23T17:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-23T17:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "source": "Ars Technica",
-      "time": "2026-12-23T16:01:07.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-23T12:36:17.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "Wired",
-      "time": "2026-12-23T10:30:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-23T09:57:01.000Z",
       "kind": "press"
     }
   ]
