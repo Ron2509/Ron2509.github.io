@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:43:35.345Z",
+  "updated": "2026-12-25T18:54:43.008Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,20 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-25T14:01:20.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "time": "2026-12-25T12:00:00.000Z",
+      "kind": "press"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -48,13 +62,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "source": "The Verge",
       "time": "2026-12-24T13:08:03.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "The night sky is not your server farm",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge",
-      "time": "2026-12-24T12:00:00.000Z",
       "kind": "press"
     },
     {
