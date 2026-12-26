@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:26:22.989Z",
+  "updated": "2026-12-26T17:47:40.668Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,27 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "Rewind 2026: AI agents got married, hackers got faster and banks went dark",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/rewind-2026-ai-agents-got-married-hackers-got-faster-and-banks-went-dark/videoshow/137060556.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-26T11:13:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "Wired",
+      "time": "2026-12-26T10:30:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired",
+      "time": "2026-12-26T10:00:00.000Z",
+      "kind": "press"
+    },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
@@ -86,13 +107,6 @@
       "kind": "press"
     },
     {
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "source": "Wired",
-      "time": "2026-12-24T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review",
@@ -104,48 +118,6 @@
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "source": "Ars Technica",
       "time": "2026-12-23T18:30:32.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source": "Ars Technica",
-      "time": "2026-12-23T17:22:03.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-23T17:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-23T17:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "source": "Ars Technica",
-      "time": "2026-12-23T16:01:07.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-23T12:36:17.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "Wired",
-      "time": "2026-12-23T10:30:00.000Z",
       "kind": "press"
     }
   ]
