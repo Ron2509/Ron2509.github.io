@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:17:40.482Z",
+  "updated": "2026-12-27T18:11:09.127Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,34 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "time": "2026-12-27T17:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "time": "2026-12-27T14:50:31.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "source": "Wired",
+      "time": "2026-12-27T11:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired",
+      "time": "2026-12-27T10:30:00.000Z",
+      "kind": "press"
+    },
     {
       "title": "Know when to say no to your AI agent",
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/know-when-to-say-no-to-your-ai-agent-artificial-intelligence-in-2027-ai-personal-assistants-and-privacy-risks-jaspreet-bindra-aibeyond/articleshow/137073717.cms",
@@ -51,24 +79,10 @@
       "kind": "press"
     },
     {
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "source": "Wired",
-      "time": "2026-12-26T10:00:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "time": "2026-12-26T00:15:05.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch",
-      "time": "2026-12-25T23:25:29.000Z",
       "kind": "press"
     },
     {
@@ -83,41 +97,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "source": "The Verge",
       "time": "2026-12-25T12:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge",
-      "time": "2026-12-24T18:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "time": "2026-12-24T13:08:03.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Top bosses are taking charge of AI as companies push for returns: HCLTech’s Alan Flower",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/top-bosses-are-taking-charge-of-ai-as-companies-push-for-returns-hcltechs-alan-flower/articleshow/137013131.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-24T11:37:51.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "source": "Wired",
-      "time": "2026-12-24T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review",
-      "time": "2026-12-24T10:00:00.000Z",
       "kind": "press"
     }
   ]
