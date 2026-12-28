@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:11:09.127Z",
+  "updated": "2026-12-28T07:11:46.855Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,34 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-28T03:37:58.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-28T00:20:31.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "time": "2026-12-27T22:15:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "time": "2026-12-27T19:32:22.000Z",
+      "kind": "press"
+    },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -51,20 +79,6 @@
       "kind": "press"
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch",
-      "time": "2026-12-26T21:30:32.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch",
-      "time": "2026-12-26T18:25:12.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Rewind 2026: AI agents got married, hackers got faster and banks went dark",
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/rewind-2026-ai-agents-got-married-hackers-got-faster-and-banks-went-dark/videoshow/137060556.cms",
       "source": "The Economic Times",
@@ -83,13 +97,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "time": "2026-12-26T00:15:05.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-25T14:01:20.000Z",
       "kind": "press"
     },
     {
