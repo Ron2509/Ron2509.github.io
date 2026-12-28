@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:11:46.855Z",
+  "updated": "2026-12-28T22:51:00.953Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,6 +16,83 @@
   ],
   "items": [
     {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "time": "2026-12-28T22:30:28.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "time": "2026-12-28T21:27:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "time": "2026-12-28T20:33:01.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "time": "2026-12-28T16:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "time": "2026-12-28T15:13:10.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "time": "2026-12-28T13:00:38.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "time": "2026-12-28T13:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "time": "2026-12-28T12:30:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "source": "Wired",
+      "time": "2026-12-28T11:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "source": "Wired",
+      "time": "2026-12-28T10:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Indian IT needs greater transparency on what’s shrinking in the AI era: Nasscom chair Srikanth Velamakanni",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/indian-it-needs-greater-transparency-on-whats-shrinking-in-the-ai-era-nasscom-chair-srikanth-velamakanni/articleshow/137099708.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-28T07:43:52.000Z",
+      "kind": "press"
+    },
+    {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -30,27 +107,6 @@
       "kind": "press"
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "time": "2026-12-27T22:15:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "time": "2026-12-27T19:32:22.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch",
-      "time": "2026-12-27T17:00:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "source": "Google DeepMind",
@@ -62,48 +118,6 @@
       "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "source": "Wired",
       "time": "2026-12-27T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "source": "Wired",
-      "time": "2026-12-27T10:30:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Know when to say no to your AI agent",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/know-when-to-say-no-to-your-ai-agent-artificial-intelligence-in-2027-ai-personal-assistants-and-privacy-risks-jaspreet-bindra-aibeyond/articleshow/137073717.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-27T02:15:46.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Rewind 2026: AI agents got married, hackers got faster and banks went dark",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/rewind-2026-ai-agents-got-married-hackers-got-faster-and-banks-went-dark/videoshow/137060556.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-26T11:13:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "source": "Wired",
-      "time": "2026-12-26T10:30:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-26T00:15:05.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "time": "2026-12-25T12:00:00.000Z",
       "kind": "press"
     }
   ]
