@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:32:20.417Z",
+  "updated": "2026-12-29T20:17:06.094Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,6 +16,76 @@
   ],
   "items": [
     {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "time": "2026-12-29T16:05:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "time": "2026-12-29T15:45:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "time": "2026-12-29T15:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "time": "2026-12-29T15:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "time": "2026-12-29T13:57:14.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "time": "2026-12-29T13:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "time": "2026-12-29T13:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "AI cracked a 167-year-old problem. Now mathematicians have a bigger one",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-cracked-a-167-year-old-problem-now-mathematicians-have-a-bigger-one/articleshow/137138695.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-29T11:30:42.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Get Ready for AI in Your Brain",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "source": "Wired",
+      "time": "2026-12-29T11:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "The Worst Hacks of 2026",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "source": "Wired",
+      "time": "2026-12-29T10:00:00.000Z",
+      "kind": "press"
+    },
+    {
       "title": "Bubble or breakthrough? Seven signposts for AI in 2027",
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/bubble-or-breakthrough-seven-signposts-for-ai-in-2027/freeform/137129258/",
       "source": "The Economic Times",
@@ -30,32 +100,11 @@
       "kind": "press"
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "time": "2026-12-28T21:27:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch",
-      "time": "2026-12-28T20:33:01.000Z",
-      "kind": "press"
-    },
-    {
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "source": "Google AI",
       "time": "2026-12-28T16:00:00.000Z",
       "kind": "lab"
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge",
-      "time": "2026-12-28T15:13:10.000Z",
-      "kind": "press"
     },
     {
       "title": "2026 was the year that AI changed security forever",
@@ -65,52 +114,10 @@
       "kind": "press"
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "The Verge",
-      "time": "2026-12-28T13:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "source": "The Verge",
-      "time": "2026-12-28T12:30:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "Math Drama Is Officially the Sexiest Drama",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
       "source": "Wired",
       "time": "2026-12-28T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "source": "Wired",
-      "time": "2026-12-28T10:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Indian IT needs greater transparency on what’s shrinking in the AI era: Nasscom chair Srikanth Velamakanni",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/indian-it-needs-greater-transparency-on-whats-shrinking-in-the-ai-era-nasscom-chair-srikanth-velamakanni/articleshow/137099708.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-28T07:43:52.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-28T03:37:58.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-28T00:20:31.000Z",
       "kind": "press"
     }
   ]
