@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:17:06.094Z",
+  "updated": "2026-12-30T06:58:41.397Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -16,17 +16,38 @@
   ],
   "items": [
     {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch",
-      "time": "2026-12-29T16:05:00.000Z",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "time": "2026-12-30T03:43:45.000Z",
       "kind": "press"
     },
     {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch",
-      "time": "2026-12-29T15:45:00.000Z",
+      "time": "2026-12-30T00:02:26.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "time": "2026-12-29T23:23:56.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "time": "2026-12-29T22:44:41.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "time": "2026-12-29T20:15:00.000Z",
       "kind": "press"
     },
     {
@@ -58,13 +79,6 @@
       "kind": "press"
     },
     {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source": "The Verge",
-      "time": "2026-12-29T13:00:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "AI cracked a 167-year-old problem. Now mathematicians have a bigger one",
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-cracked-a-167-year-old-problem-now-mathematicians-have-a-bigger-one/articleshow/137138695.cms",
       "source": "The Economic Times",
@@ -90,34 +104,6 @@
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/bubble-or-breakthrough-seven-signposts-for-ai-in-2027/freeform/137129258/",
       "source": "The Economic Times",
       "time": "2026-12-29T06:16:11.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "time": "2026-12-28T22:30:28.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google AI",
-      "time": "2026-12-28T16:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "time": "2026-12-28T13:00:38.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-      "source": "Wired",
-      "time": "2026-12-28T11:00:00.000Z",
       "kind": "press"
     }
   ]
