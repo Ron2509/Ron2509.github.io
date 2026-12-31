@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:49:25.020Z",
+  "updated": "2026-12-31T07:02:44.312Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,13 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "2027 welcomes you to the real world of artificial intelligence",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/2027-welcomes-you-to-the-real-world-of-artificial-intelligence/articleshow/137181327.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-31T00:00:00.000Z",
+      "kind": "press"
+    },
     {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
@@ -76,41 +83,6 @@
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch",
       "time": "2026-12-29T23:23:56.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI",
-      "time": "2026-12-29T15:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI",
-      "time": "2026-12-29T15:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "AI cracked a 167-year-old problem. Now mathematicians have a bigger one",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-cracked-a-167-year-old-problem-now-mathematicians-have-a-bigger-one/articleshow/137138695.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-29T11:30:42.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Get Ready for AI in Your Brain",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "source": "Wired",
-      "time": "2026-12-29T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "The Worst Hacks of 2026",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "source": "Wired",
-      "time": "2026-12-29T10:00:00.000Z",
       "kind": "press"
     }
   ]
