@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:04:00.893Z",
+  "updated": "2027-01-01T07:27:16.029Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -104,6 +104,34 @@
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "time": "2026-12-30T10:47:35.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "time": "2026-12-30T00:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "time": "2026-12-29T15:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "time": "2026-12-29T15:00:00.000Z",
+      "kind": "lab"
+    },
+    {
+      "title": "AI cracked a 167-year-old problem. Now mathematicians have a bigger one",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-cracked-a-167-year-old-problem-now-mathematicians-have-a-bigger-one/articleshow/137138695.cms",
+      "source": "The Economic Times",
+      "time": "2026-12-29T11:30:42.000Z",
       "kind": "press"
     }
   ]
