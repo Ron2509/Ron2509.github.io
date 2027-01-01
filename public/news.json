@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:27:16.029Z",
+  "updated": "2027-01-01T20:14:48.257Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,34 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "time": "2027-01-01T18:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "time": "2027-01-01T16:56:47.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "time": "2027-01-01T13:00:00.000Z",
+      "kind": "press"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica",
+      "time": "2027-01-01T12:00:59.000Z",
+      "kind": "press"
+    },
     {
       "title": "AI is coming up with math that even experts find strange",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -55,83 +83,6 @@
       "url": "https://economictimes.indiatimes.com/ai/ai-insights/why-techno-digital-is-staying-out-of-the-gpu-as-a-service-race-for-now/articleshow/137195988.cms",
       "source": "The Economic Times",
       "time": "2026-12-31T10:21:12.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "2027 welcomes you to the real world of artificial intelligence",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/2027-welcomes-you-to-the-real-world-of-artificial-intelligence/articleshow/137181327.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-31T00:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-30T15:32:19.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch",
-      "time": "2026-12-30T15:27:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge",
-      "time": "2026-12-30T14:28:47.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge",
-      "time": "2026-12-30T13:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "source": "Wired",
-      "time": "2026-12-30T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-30T10:47:35.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face",
-      "time": "2026-12-30T00:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI",
-      "time": "2026-12-29T15:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI",
-      "time": "2026-12-29T15:00:00.000Z",
-      "kind": "lab"
-    },
-    {
-      "title": "AI cracked a 167-year-old problem. Now mathematicians have a bigger one",
-      "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-cracked-a-167-year-old-problem-now-mathematicians-have-a-bigger-one/articleshow/137138695.cms",
-      "source": "The Economic Times",
-      "time": "2026-12-29T11:30:42.000Z",
       "kind": "press"
     }
   ]
