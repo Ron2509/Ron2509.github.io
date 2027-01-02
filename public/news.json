@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:55:30.894Z",
+  "updated": "2027-01-02T18:38:59.457Z",
   "sources": [
     "MIT Technology Review",
     "BBC News",
@@ -15,6 +15,13 @@
     "Hugging Face"
   ],
   "items": [
+    {
+      "title": "A bad week for Anthropic and privacy",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "source": "TechCrunch",
+      "time": "2027-01-02T18:12:30.000Z",
+      "kind": "press"
+    },
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
       "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
@@ -58,13 +65,6 @@
       "kind": "press"
     },
     {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch",
-      "time": "2026-12-31T18:30:00.000Z",
-      "kind": "press"
-    },
-    {
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
       "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
       "source": "Wired",
@@ -98,27 +98,6 @@
       "source": "Hugging Face",
       "time": "2026-12-31T00:00:00.000Z",
       "kind": "lab"
-    },
-    {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-30T15:32:19.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "source": "Wired",
-      "time": "2026-12-30T11:00:00.000Z",
-      "kind": "press"
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "time": "2026-12-30T10:47:35.000Z",
-      "kind": "press"
     }
   ]
 }
